@@ -1,8 +1,11 @@
-# Python
+# ── Python compiled files ────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
+*.pyo
+
+# ── Build / packaging ────────────────────────────────────────────
 *.egg
 *.egg-info/
 dist/
@@ -12,40 +15,59 @@ parts/
 var/
 sdist/
 wheels/
-*.egg-info/
 .installed.cfg
 MANIFEST
 
-# Virtual environments
-.env
-.venv
-env/
+# ── Virtual environments ─────────────────────────────────────────
+# covers any name the user gives their venv
 venv/
+.venv/
+env/
+.env/
 ENV/
 env.bak/
 venv.bak/
+virtualenv/
+.virtualenv/
 
-# Testing & Coverage
+# ── Testing & coverage ───────────────────────────────────────────
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
 coverage.xml
 *.cover
+nosetests.xml
+test-results/
 
-# Reports (generated at runtime)
+# ── Reports — generated at runtime, not source code ─────────────
 reports/*.pdf
 reports/*.html
 
-# Data (generated at runtime)
+# ── Data — generated at runtime ──────────────────────────────────
 data/generated_logs.csv
+data/*.csv
 
-# IDE
+# ── IDE / editor ─────────────────────────────────────────────────
 .vscode/
 .idea/
 *.swp
 *.swo
-.DS_Store
-Thumbs.db
+*.swn
+*~
+.project
+.pydevproject
 
-# Logs
+# ── OS files ─────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────────
 *.log
+logs/
